@@ -1,0 +1,21 @@
+﻿jiu_one_click_meiji = {
+	is_shown = {
+		is_player = yes
+		jiu_can_enact_meiji_restoration = yes
+	}
+
+	possible = { always = yes }
+
+	when_taken = {
+		if = {
+			limit = { jiu_has_restored_emperor = yes }
+			custom_tooltip = jiu_meiji_reforms_only_effect_tt
+		}
+		else = {
+			custom_tooltip = jiu_meiji_decision_effect_tt
+		}
+		hidden_effect = { jiu_enact_meiji_restoration = yes }
+	}
+
+	ai_chance = { value = 0 }
+}

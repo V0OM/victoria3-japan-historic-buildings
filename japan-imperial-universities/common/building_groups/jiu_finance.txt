@@ -1,0 +1,6 @@
+﻿bg_jiu_finance = {
+	parent_group = bg_private_infrastructure
+	lens = trade
+	infrastructure_usage_per_level = 0.5
+	stateregion_max_level = no
+}

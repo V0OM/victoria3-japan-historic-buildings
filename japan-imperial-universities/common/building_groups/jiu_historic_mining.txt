@@ -1,0 +1,6 @@
+﻿bg_jiu_historic_mining = {
+	parent_group = bg_manufacturing
+	lens = mine
+	urbanization = 10
+	infrastructure_usage_per_level = 2
+}

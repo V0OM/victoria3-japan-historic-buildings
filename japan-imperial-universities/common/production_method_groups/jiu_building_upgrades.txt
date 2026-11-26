@@ -1,0 +1,80 @@
+﻿pmg_jiu_research_focus = {
+	production_methods = {
+		pm_jiu_research_general
+		pm_jiu_research_engineering
+		pm_jiu_research_medicine
+		pm_jiu_research_agriculture
+		pm_jiu_research_public_affairs
+	}
+}
+
+pmg_jiu_research_institutes = {
+	production_methods = {
+		pm_jiu_institute_lectures
+		pm_jiu_institute_faculties
+		pm_jiu_institute_advanced
+	}
+}
+
+pmg_jiu_shipyard_upgrade = {
+	production_methods = {
+		pm_jiu_shipyard_standard
+		pm_jiu_shipyard_mechanical
+		pm_jiu_shipyard_electrical
+	}
+}
+
+pmg_jiu_arsenal_upgrade = {
+	production_methods = {
+		pm_jiu_arsenal_standard
+		pm_jiu_arsenal_precision
+		pm_jiu_arsenal_powered
+	}
+}
+
+pmg_jiu_industry_upgrade = {
+	production_methods = {
+		pm_jiu_industry_standard
+		pm_jiu_industry_mechanical
+		pm_jiu_industry_electrical
+	}
+}
+
+pmg_jiu_rail_upgrade = {
+	production_methods = {
+		pm_jiu_rail_standard
+		pm_jiu_rail_double_track
+		pm_jiu_rail_electric
+	}
+}
+
+pmg_jiu_power_upgrade = {
+	production_methods = {
+		pm_jiu_power_standard
+		pm_jiu_power_ac
+		pm_jiu_power_high_voltage
+	}
+}
+
+pmg_jiu_finance_upgrade = {
+	production_methods = {
+		pm_jiu_finance_standard
+		pm_jiu_finance_clearing
+		pm_jiu_finance_network
+	}
+}
+
+pmg_jiu_mint_upgrade = {
+	production_methods = {
+		pm_jiu_mint_standard
+		pm_jiu_mint_steam_press
+		pm_jiu_mint_electric_press
+	}
+}
+
+pmg_jiu_muroran_ordnance = {
+	production_methods = {
+		pm_jiu_muroran_civil_supply
+		pm_jiu_muroran_ordnance_supply
+	}
+}

@@ -1,0 +1,143 @@
+﻿pmg_jiu_tokyo_faculty = {
+	production_methods = { pm_jiu_tokyo_faculty }
+}
+
+pmg_jiu_nagoya_university = {
+	production_methods = { pm_jiu_nagoya_university }
+}
+
+pmg_jiu_kanazawa_university = {
+	production_methods = { pm_jiu_kanazawa_university }
+}
+
+pmg_jiu_osaka_university = {
+	production_methods = { pm_jiu_osaka_university }
+}
+
+pmg_jiu_hiroshima_university = {
+	production_methods = { pm_jiu_hiroshima_university }
+}
+
+pmg_jiu_nagasaki_university = {
+	production_methods = { pm_jiu_nagasaki_university }
+}
+
+pmg_jiu_niigata_university = {
+	production_methods = { pm_jiu_niigata_university }
+}
+
+pmg_jiu_aomori_university = {
+	production_methods = { pm_jiu_aomori_university }
+}
+
+pmg_jiu_kyoto_faculty = {
+	production_methods = { pm_jiu_kyoto_faculty }
+}
+
+pmg_jiu_hokkaido_imperial_university = {
+	production_methods = { pm_jiu_hokkaido_imperial_university }
+}
+
+pmg_jiu_nagasaki_shipyard = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_nagasaki_shipyard
+		pm_jiu_nagasaki_shipyard_metal
+	}
+}
+
+pmg_jiu_yokosuka_shipyard = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_yokosuka_shipyard
+		pm_jiu_yokosuka_shipyard_metal
+	}
+}
+
+pmg_jiu_kure_naval_arsenal = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_kure_naval_arsenal
+		pm_jiu_kure_naval_arsenal_metal
+	}
+}
+
+pmg_jiu_sasebo_naval_arsenal = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_sasebo_naval_arsenal
+		pm_jiu_sasebo_naval_arsenal_metal
+	}
+}
+
+pmg_jiu_maizuru_naval_arsenal = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_maizuru_naval_arsenal
+		pm_jiu_maizuru_naval_arsenal_metal
+	}
+}
+
+pmg_jiu_kawasaki_kobe_shipyard = {
+	ai_selection = most_productive
+	production_methods = {
+		pm_jiu_kawasaki_kobe_shipyard
+		pm_jiu_kawasaki_kobe_shipyard_metal
+	}
+}
+
+pmg_jiu_osaka_arsenal = {
+	production_methods = { pm_jiu_osaka_arsenal }
+}
+
+pmg_jiu_koishikawa_arsenal = {
+	production_methods = { pm_jiu_koishikawa_arsenal }
+}
+
+pmg_jiu_muroran_steel_works = {
+	production_methods = { pm_jiu_muroran_steel_works }
+}
+
+pmg_jiu_tomioka_silk_mill = {
+	production_methods = { pm_jiu_tomioka_silk_mill }
+}
+
+pmg_jiu_miike_miyanohara_mine = {
+	production_methods = { pm_jiu_miike_miyanohara_mine }
+}
+
+pmg_jiu_yawata_steel_works = {
+	production_methods = { pm_jiu_yawata_steel_works }
+}
+
+pmg_jiu_kamaishi_steel_works = {
+	production_methods = { pm_jiu_kamaishi_steel_works }
+}
+
+pmg_jiu_shimbashi_station = {
+	production_methods = { pm_jiu_shimbashi_station }
+}
+
+pmg_jiu_keage_hydroelectric_station = {
+	production_methods = { pm_jiu_keage_hydroelectric_station }
+}
+
+pmg_jiu_osaka_stock_exchange = {
+	production_methods = { pm_jiu_osaka_stock_exchange }
+}
+
+pmg_jiu_yokohama_specie_bank = {
+	production_methods = { pm_jiu_yokohama_specie_bank }
+}
+
+pmg_jiu_tokyo_stock_exchange = {
+	production_methods = { pm_jiu_tokyo_stock_exchange }
+}
+
+pmg_jiu_bank_of_japan = {
+	production_methods = { pm_jiu_bank_of_japan }
+}
+
+pmg_jiu_osaka_mint = {
+	production_methods = { pm_jiu_osaka_mint }
+}

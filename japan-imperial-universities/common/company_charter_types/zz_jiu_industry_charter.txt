@@ -1,0 +1,3 @@
+﻿INJECT:industry_charter = {
+	cooldown = { years = 0 }
+}

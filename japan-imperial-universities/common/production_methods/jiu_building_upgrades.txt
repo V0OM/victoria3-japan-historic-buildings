@@ -1,0 +1,400 @@
+﻿pm_jiu_research_general = {
+	texture = "gfx/interface/icons/production_method_icons/philosophy_dept.dds"
+	is_default = yes
+}
+
+pm_jiu_research_engineering = {
+	texture = "gfx/interface/icons/production_method_icons/unused/engineering_university.dds"
+	unlocking_technologies = { mechanical_tools }
+	country_modifiers = {
+		workforce_scaled = {
+			country_production_tech_spread_mult = 0.2
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_construction_mult = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 6
+			goods_input_tools_add = 4
+		}
+	}
+}
+
+pm_jiu_research_medicine = {
+	texture = "gfx/interface/icons/production_method_icons/pharmacies.dds"
+	unlocking_technologies = { medical_degrees }
+	state_modifiers = {
+		workforce_scaled = {
+			state_mortality_mult = -0.1
+			state_education_access_add = 0.05
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 6
+			goods_input_fabric_add = 4
+		}
+	}
+}
+
+pm_jiu_research_agriculture = {
+	texture = "gfx/interface/icons/production_method_icons/improved_fertilizer.dds"
+	unlocking_technologies = { intensive_agriculture }
+	state_modifiers = {
+		workforce_scaled = {
+			building_group_bg_agriculture_throughput_add = 0.2
+			building_group_bg_logging_throughput_add = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 6
+		}
+	}
+}
+
+pm_jiu_research_public_affairs = {
+	texture = "gfx/interface/icons/production_method_icons/unused/social_science.dds"
+	unlocking_technologies = { central_archives }
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 35
+			country_society_tech_spread_mult = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 8
+		}
+	}
+}
+
+pm_jiu_institute_lectures = {
+	texture = "gfx/interface/icons/production_method_icons/scholastic_education.dds"
+	is_default = yes
+}
+
+pm_jiu_institute_faculties = {
+	texture = "gfx/interface/icons/production_method_icons/lectors.dds"
+	unlocking_technologies = { empiricism }
+	country_modifiers = {
+		workforce_scaled = {
+			country_weekly_innovation_add = 12
+			country_weekly_innovation_max_add = 12
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 10
+		}
+	}
+}
+
+pm_jiu_institute_advanced = {
+	texture = "gfx/interface/icons/production_method_icons/analytical_philosophy_department.dds"
+	unlocking_technologies = { dialectics }
+	country_modifiers = {
+		workforce_scaled = {
+			country_weekly_innovation_add = 24
+			country_weekly_innovation_max_add = 24
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 18
+			goods_input_tools_add = 6
+		}
+	}
+}
+
+pm_jiu_shipyard_standard = {
+	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
+}
+
+pm_jiu_shipyard_mechanical = {
+	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
+	unlocking_technologies = { mechanical_tools }
+	country_modifiers = {
+		workforce_scaled = {
+			country_ship_construction_add = 12
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 8
+		}
+		unscaled = {
+			building_throughput_add = 0.3
+		}
+	}
+}
+
+pm_jiu_shipyard_electrical = {
+	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+	unlocking_technologies = { gantry_cranes }
+	country_modifiers = {
+		workforce_scaled = {
+			country_ship_construction_add = 25
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 12
+			goods_input_electricity_add = 12
+		}
+		unscaled = {
+			building_throughput_add = 0.65
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+pm_jiu_arsenal_standard = {
+	texture = "gfx/interface/icons/production_method_icons/muskets.dds"
+	is_default = yes
+}
+
+pm_jiu_arsenal_precision = {
+	texture = "gfx/interface/icons/production_method_icons/bolt_action_rifles.dds"
+	unlocking_technologies = { bolt_action_rifles }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 10
+		}
+		unscaled = {
+			building_throughput_add = 0.35
+		}
+	}
+}
+
+pm_jiu_arsenal_powered = {
+	texture = "gfx/interface/icons/production_method_icons/precision_tools.dds"
+	unlocking_technologies = { pneumatic_tools }
+	country_modifiers = {
+		workforce_scaled = {
+			country_military_tech_spread_mult = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 14
+			goods_input_electricity_add = 8
+		}
+		unscaled = {
+			building_throughput_add = 0.7
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+pm_jiu_industry_standard = {
+	texture = "gfx/interface/icons/production_method_icons/crude_tools.dds"
+	is_default = yes
+}
+
+pm_jiu_industry_mechanical = {
+	texture = "gfx/interface/icons/production_method_icons/mechanized_workshops.dds"
+	unlocking_technologies = { mechanical_tools }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 8
+		}
+		unscaled = {
+			building_throughput_add = 0.35
+		}
+	}
+}
+
+pm_jiu_industry_electrical = {
+	texture = "gfx/interface/icons/production_method_icons/electric_engines.dds"
+	unlocking_technologies = { electrical_capacitors }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 12
+			goods_input_electricity_add = 10
+		}
+		unscaled = {
+			building_throughput_add = 0.65
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+pm_jiu_rail_standard = {
+	texture = "gfx/interface/icons/production_method_icons/trains_steam.dds"
+	is_default = yes
+}
+
+pm_jiu_rail_double_track = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { rotary_valve_engine }
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 18
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 8
+			goods_output_transportation_add = 35
+		}
+	}
+}
+
+pm_jiu_rail_electric = {
+	texture = "gfx/interface/icons/production_method_icons/trains_electric.dds"
+	unlocking_technologies = { electric_railway }
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 35
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 12
+			goods_input_coal_add = -20
+			goods_output_transportation_add = 80
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+pm_jiu_power_standard = {
+	texture = "gfx/interface/icons/production_method_icons/hydroelectric_plant.dds"
+	is_default = yes
+}
+
+pm_jiu_power_ac = {
+	texture = "gfx/interface/icons/production_method_icons/power_plant.dds"
+	unlocking_technologies = { electrical_capacitors }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 3
+			goods_input_tools_add = 6
+			goods_output_electricity_add = 65
+		}
+	}
+}
+
+pm_jiu_power_high_voltage = {
+	texture = "gfx/interface/icons/production_method_icons/electric_engines.dds"
+	unlocking_technologies = { electric_railway }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 6
+			goods_input_tools_add = 10
+			goods_output_electricity_add = 150
+		}
+	}
+}
+
+pm_jiu_finance_standard = {
+	texture = "gfx/interface/icons/production_method_icons/unused/stock_exchange.dds"
+	is_default = yes
+}
+
+pm_jiu_finance_clearing = {
+	texture = "gfx/interface/icons/production_method_icons/vertical_filing_cabinets.dds"
+	unlocking_technologies = { central_banking }
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 20
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 20
+			state_trade_capacity_mult = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 8
+		}
+	}
+}
+
+pm_jiu_finance_network = {
+	texture = "gfx/interface/icons/production_method_icons/unused/financial_district.dds"
+	unlocking_technologies = { investment_banks }
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 45
+		}
+	}
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 40
+			state_trade_capacity_mult = 0.3
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 15
+		}
+	}
+}
+
+pm_jiu_mint_standard = {
+	texture = "gfx/interface/icons/production_method_icons/gold_mining.dds"
+	is_default = yes
+}
+
+pm_jiu_mint_steam_press = {
+	texture = "gfx/interface/icons/production_method_icons/mechanized_workshops.dds"
+	unlocking_technologies = { mechanical_tools }
+	country_modifiers = {
+		workforce_scaled = {
+			country_minting_mult = 0.15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 10
+			goods_input_tools_add = 5
+		}
+	}
+}
+
+pm_jiu_mint_electric_press = {
+	texture = "gfx/interface/icons/production_method_icons/electric_engines.dds"
+	unlocking_technologies = { electrical_capacitors }
+	country_modifiers = {
+		workforce_scaled = {
+			country_minting_mult = 0.3
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 18
+			goods_input_tools_add = 8
+			goods_input_electricity_add = 8
+		}
+	}
+
+	required_input_goods = electricity
+}
+
+pm_jiu_muroran_civil_supply = {
+	texture = "gfx/interface/icons/production_method_icons/blister_steel_process.dds"
+}
+
+pm_jiu_muroran_ordnance_supply = {
+	texture = "gfx/interface/icons/production_method_icons/breech_loading_artillery_production.dds"
+	unlocking_technologies = { breech_loading_artillery }
+
+	building_modifiers = {
+		workforce_scaled = {
+			goods_output_artillery_add = 75
+		}
+	}
+}
