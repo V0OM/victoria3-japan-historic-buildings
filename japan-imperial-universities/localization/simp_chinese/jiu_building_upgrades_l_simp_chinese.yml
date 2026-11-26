@@ -101,3 +101,7 @@
  pmg_jiu_muroran_ordnance:0 "军工供货"
  pm_jiu_muroran_civil_supply:0 "民用钢材"
  pm_jiu_muroran_ordnance_supply:0 "重炮供货"
+ state_building_jiu_ashio_copper_mine_max_level_add:0 "$building_jiu_ashio_copper_mine$最大等级"
+ state_building_jiu_ashio_copper_mine_max_level_add_desc:0 "该州$building_jiu_ashio_copper_mine$可建造的最高等级。"
+ state_building_jiu_yubari_coal_mine_max_level_add:0 "$building_jiu_yubari_coal_mine$最大等级"
+ state_building_jiu_yubari_coal_mine_max_level_add_desc:0 "该州$building_jiu_yubari_coal_mine$可建造的最高等级。"

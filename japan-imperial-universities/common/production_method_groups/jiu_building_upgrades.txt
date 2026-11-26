@@ -1,4 +1,5 @@
 ﻿pmg_jiu_research_focus = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_research_general
 		pm_jiu_research_engineering
@@ -9,6 +10,7 @@
 }
 
 pmg_jiu_research_institutes = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_institute_lectures
 		pm_jiu_institute_faculties
@@ -17,6 +19,7 @@ pmg_jiu_research_institutes = {
 }
 
 pmg_jiu_shipyard_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_shipyard_standard
 		pm_jiu_shipyard_mechanical
@@ -25,6 +28,7 @@ pmg_jiu_shipyard_upgrade = {
 }
 
 pmg_jiu_arsenal_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_arsenal_standard
 		pm_jiu_arsenal_precision
@@ -33,6 +37,7 @@ pmg_jiu_arsenal_upgrade = {
 }
 
 pmg_jiu_industry_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_industry_standard
 		pm_jiu_industry_mechanical
@@ -41,6 +46,7 @@ pmg_jiu_industry_upgrade = {
 }
 
 pmg_jiu_rail_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_rail_standard
 		pm_jiu_rail_double_track
@@ -49,6 +55,7 @@ pmg_jiu_rail_upgrade = {
 }
 
 pmg_jiu_power_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_power_standard
 		pm_jiu_power_ac
@@ -57,6 +64,7 @@ pmg_jiu_power_upgrade = {
 }
 
 pmg_jiu_finance_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_finance_standard
 		pm_jiu_finance_clearing
@@ -65,6 +73,7 @@ pmg_jiu_finance_upgrade = {
 }
 
 pmg_jiu_mint_upgrade = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_mint_standard
 		pm_jiu_mint_steam_press
@@ -73,6 +82,7 @@ pmg_jiu_mint_upgrade = {
 }
 
 pmg_jiu_muroran_ordnance = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_refining.dds"
 	production_methods = {
 		pm_jiu_muroran_civil_supply
 		pm_jiu_muroran_ordnance_supply

@@ -101,3 +101,7 @@
  pmg_jiu_muroran_ordnance:0 "Ordnance Supply"
  pm_jiu_muroran_civil_supply:0 "Civilian Steel Supply"
  pm_jiu_muroran_ordnance_supply:0 "Heavy Artillery Supply"
+ state_building_jiu_ashio_copper_mine_max_level_add:0 "Maximum $building_jiu_ashio_copper_mine$ Level"
+ state_building_jiu_ashio_copper_mine_max_level_add_desc:0 "The maximum buildable level of $building_jiu_ashio_copper_mine$ in this State."
+ state_building_jiu_yubari_coal_mine_max_level_add:0 "Maximum $building_jiu_yubari_coal_mine$ Level"
+ state_building_jiu_yubari_coal_mine_max_level_add_desc:0 "The maximum buildable level of $building_jiu_yubari_coal_mine$ in this State."

@@ -1,20 +1,44 @@
 ﻿jiu_one_click_meiji = {
 	is_shown = {
 		is_player = yes
-		jiu_can_enact_meiji_restoration = yes
+		this = c:JAP
+		OR = {
+			AND = {
+				has_variable = jiu_meiji_completed
+				jiu_has_restored_emperor = yes
+			}
+			AND = {
+				has_law = law_type:law_monarchy
+				has_law = law_type:law_bakufu
+				has_law_or_variant = law_type:law_isolationism
+				NOR = {
+					has_variable = japan_restoration_complete
+					has_journal_entry = je_meiji_restoration
+				}
+			}
+		}
 	}
 
-	possible = { always = yes }
+	possible = {
+		OR = {
+			has_variable = jiu_meiji_completed
+			AND = {
+				has_technology_researched = international_trade
+				NOT = { has_law_or_variant = law_type:law_command_economy }
+			}
+		}
+	}
 
 	when_taken = {
 		if = {
-			limit = { jiu_has_restored_emperor = yes }
-			custom_tooltip = jiu_meiji_reforms_only_effect_tt
+			limit = { has_variable = jiu_meiji_completed }
+			custom_tooltip = jiu_meiji_resume_effect_tt
+			hidden_effect = { jiu_resume_legacy_meiji_reforms = yes }
 		}
 		else = {
-			custom_tooltip = jiu_meiji_decision_effect_tt
+			activate_law = law_type:law_free_trade
+			custom_tooltip = jiu_meiji_start_effect_tt
 		}
-		hidden_effect = { jiu_enact_meiji_restoration = yes }
 	}
 
 	ai_chance = { value = 0 }

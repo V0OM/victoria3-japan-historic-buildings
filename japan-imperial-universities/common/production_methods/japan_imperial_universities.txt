@@ -3,9 +3,9 @@
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_bureaucracy_add = 50
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_bureaucracy_add = 35
+			country_weekly_innovation_add = 2
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
@@ -16,7 +16,7 @@
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 35
+			goods_input_paper_add = 12
 		}
 	}
 }
@@ -26,9 +26,9 @@ pm_jiu_nagoya_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_production_tech_spread_mult = 0.3
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_production_tech_spread_mult = 0.04
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
@@ -39,7 +39,7 @@ pm_jiu_nagoya_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 25
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -49,14 +49,14 @@ pm_jiu_kanazawa_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_education_access_add = 0.1
+			state_education_access_add = 0.05
 		}
 	}
 
@@ -67,7 +67,7 @@ pm_jiu_kanazawa_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -77,14 +77,14 @@ pm_jiu_osaka_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_capitalists_investment_pool_efficiency_mult = 0.35
+			state_capitalists_investment_pool_efficiency_mult = 0.1
 		}
 	}
 
@@ -95,7 +95,7 @@ pm_jiu_osaka_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 25
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -105,14 +105,14 @@ pm_jiu_hiroshima_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_infrastructure_add = 25
+			state_infrastructure_add = 12
 		}
 	}
 
@@ -123,7 +123,7 @@ pm_jiu_hiroshima_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -133,14 +133,14 @@ pm_jiu_nagasaki_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_trade_capacity_mult = 0.35
+			state_trade_capacity_mult = 0.15
 		}
 	}
 
@@ -151,7 +151,7 @@ pm_jiu_nagasaki_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -161,14 +161,14 @@ pm_jiu_niigata_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			building_rice_farm_throughput_add = 0.25
+			building_rice_farm_throughput_add = 0.1
 		}
 	}
 
@@ -179,7 +179,7 @@ pm_jiu_niigata_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -189,14 +189,14 @@ pm_jiu_aomori_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 1
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			building_group_bg_logging_throughput_add = 0.25
+			building_group_bg_logging_throughput_add = 0.1
 		}
 	}
 
@@ -207,7 +207,7 @@ pm_jiu_aomori_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
+			goods_input_paper_add = 8
 		}
 	}
 }
@@ -217,14 +217,14 @@ pm_jiu_kyoto_faculty = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 2
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_pop_qualifications_mult = 1
+			state_pop_qualifications_mult = 0.4
 		}
 	}
 
@@ -235,7 +235,7 @@ pm_jiu_kyoto_faculty = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 35
+			goods_input_paper_add = 12
 		}
 	}
 }
@@ -245,15 +245,15 @@ pm_jiu_hokkaido_imperial_university = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 40
-			country_weekly_innovation_max_add = 40
+			country_weekly_innovation_add = 2
+			country_weekly_innovation_max_add = 1
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_migration_pull_mult = 0.3
-			state_infrastructure_add = 20
+			state_migration_pull_mult = 0.2
+			state_infrastructure_add = 10
 		}
 	}
 
@@ -264,7 +264,7 @@ pm_jiu_hokkaido_imperial_university = {
 			building_employment_laborers_add = 150
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 30
+			goods_input_paper_add = 12
 		}
 	}
 }
@@ -274,8 +274,8 @@ pm_jiu_nagasaki_shipyard = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 35
-			country_supply_ship_construction_progress_max_mult = 0.5
+			country_ship_construction_add = 10
+			country_supply_ship_construction_progress_max_mult = 0.15
 		}
 	}
 
@@ -287,11 +287,11 @@ pm_jiu_nagasaki_shipyard = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 60
-			goods_input_hardwood_add = 20
-			goods_input_fabric_add = 25
-			goods_input_tools_add = 15
-			goods_output_clippers_add = 75
+			goods_input_wood_add = 40
+			goods_input_hardwood_add = 10
+			goods_input_fabric_add = 20
+			goods_input_tools_add = 5
+			goods_output_clippers_add = 55
 		}
 	}
 }
@@ -299,12 +299,12 @@ pm_jiu_nagasaki_shipyard = {
 pm_jiu_nagasaki_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 50
-			country_supply_ship_construction_progress_max_mult = 0.5
+			country_ship_construction_add = 20
+			country_supply_ship_construction_progress_max_mult = 0.15
 		}
 	}
 
@@ -316,11 +316,11 @@ pm_jiu_nagasaki_shipyard_metal = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 35
-			goods_input_coal_add = 20
+			goods_input_steel_add = 30
+			goods_input_coal_add = 12
 			goods_input_engines_add = 10
-			goods_input_tools_add = 15
-			goods_output_steamers_add = 90
+			goods_input_tools_add = 5
+			goods_output_steamers_add = 75
 		}
 	}
 }
@@ -330,8 +330,8 @@ pm_jiu_yokosuka_shipyard = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 35
-			country_military_tech_spread_mult = 0.25
+			country_ship_construction_add = 12
+			country_military_tech_spread_mult = 0.05
 		}
 	}
 
@@ -343,11 +343,11 @@ pm_jiu_yokosuka_shipyard = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 60
-			goods_input_hardwood_add = 22
-			goods_input_fabric_add = 25
-			goods_input_tools_add = 10
-			goods_output_clippers_add = 80
+			goods_input_wood_add = 45
+			goods_input_hardwood_add = 12
+			goods_input_fabric_add = 20
+			goods_input_tools_add = 5
+			goods_output_clippers_add = 60
 		}
 	}
 }
@@ -355,12 +355,12 @@ pm_jiu_yokosuka_shipyard = {
 pm_jiu_yokosuka_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 50
-			country_military_tech_spread_mult = 0.25
+			country_ship_construction_add = 22
+			country_military_tech_spread_mult = 0.05
 		}
 	}
 
@@ -372,11 +372,11 @@ pm_jiu_yokosuka_shipyard_metal = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 35
-			goods_input_coal_add = 20
+			goods_input_steel_add = 32
+			goods_input_coal_add = 12
 			goods_input_engines_add = 10
-			goods_input_tools_add = 10
-			goods_output_steamers_add = 90
+			goods_input_tools_add = 6
+			goods_output_steamers_add = 80
 		}
 	}
 }
@@ -386,7 +386,7 @@ pm_jiu_kure_naval_arsenal = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 65
+			country_ship_construction_add = 18
 		}
 	}
 
@@ -398,11 +398,11 @@ pm_jiu_kure_naval_arsenal = {
 			building_employment_clerks_add = 300
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 80
-			goods_input_hardwood_add = 28
-			goods_input_fabric_add = 30
-			goods_input_tools_add = 20
-			goods_output_clippers_add = 105
+			goods_input_wood_add = 55
+			goods_input_hardwood_add = 15
+			goods_input_fabric_add = 25
+			goods_input_tools_add = 8
+			goods_output_clippers_add = 75
 		}
 	}
 }
@@ -410,12 +410,12 @@ pm_jiu_kure_naval_arsenal = {
 pm_jiu_kure_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 100
-			country_ship_group_capital_ships_construction_progress_max_mult = 1
+			country_ship_construction_add = 35
+			country_ship_group_capital_ships_construction_progress_max_mult = 0.25
 		}
 	}
 
@@ -427,11 +427,11 @@ pm_jiu_kure_naval_arsenal_metal = {
 			building_employment_clerks_add = 300
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 70
-			goods_input_coal_add = 30
-			goods_input_engines_add = 20
-			goods_input_tools_add = 20
-			goods_output_steamers_add = 120
+			goods_input_steel_add = 45
+			goods_input_coal_add = 15
+			goods_input_engines_add = 12
+			goods_input_tools_add = 10
+			goods_output_steamers_add = 100
 		}
 	}
 }
@@ -441,7 +441,7 @@ pm_jiu_sasebo_naval_arsenal = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 42
+			country_ship_construction_add = 14
 		}
 	}
 
@@ -453,11 +453,11 @@ pm_jiu_sasebo_naval_arsenal = {
 			building_employment_clerks_add = 300
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 70
-			goods_input_hardwood_add = 20
-			goods_input_fabric_add = 26
-			goods_input_tools_add = 15
-			goods_output_clippers_add = 88
+			goods_input_wood_add = 48
+			goods_input_hardwood_add = 12
+			goods_input_fabric_add = 22
+			goods_input_tools_add = 6
+			goods_output_clippers_add = 65
 		}
 	}
 }
@@ -465,12 +465,12 @@ pm_jiu_sasebo_naval_arsenal = {
 pm_jiu_sasebo_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 65
-			country_ship_group_cruisers_construction_progress_max_mult = 0.5
+			country_ship_construction_add = 26
+			country_ship_group_cruisers_construction_progress_max_mult = 0.2
 		}
 	}
 
@@ -482,11 +482,11 @@ pm_jiu_sasebo_naval_arsenal_metal = {
 			building_employment_clerks_add = 300
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 50
-			goods_input_coal_add = 20
-			goods_input_engines_add = 14
-			goods_input_tools_add = 15
-			goods_output_steamers_add = 100
+			goods_input_steel_add = 35
+			goods_input_coal_add = 12
+			goods_input_engines_add = 11
+			goods_input_tools_add = 8
+			goods_output_steamers_add = 85
 		}
 	}
 }
@@ -496,8 +496,8 @@ pm_jiu_maizuru_naval_arsenal = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 38
-			country_ship_group_torpedo_craft_construction_progress_max_mult = 0.6
+			country_ship_construction_add = 12
+			country_ship_group_torpedo_craft_construction_progress_max_mult = 0.2
 		}
 	}
 
@@ -509,11 +509,11 @@ pm_jiu_maizuru_naval_arsenal = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 58
-			goods_input_hardwood_add = 18
-			goods_input_fabric_add = 24
-			goods_input_tools_add = 10
-			goods_output_clippers_add = 72
+			goods_input_wood_add = 42
+			goods_input_hardwood_add = 10
+			goods_input_fabric_add = 20
+			goods_input_tools_add = 5
+			goods_output_clippers_add = 56
 		}
 	}
 }
@@ -521,12 +521,12 @@ pm_jiu_maizuru_naval_arsenal = {
 pm_jiu_maizuru_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 55
-			country_ship_group_torpedo_craft_construction_progress_max_mult = 0.6
+			country_ship_construction_add = 22
+			country_ship_group_torpedo_craft_construction_progress_max_mult = 0.2
 		}
 	}
 
@@ -538,11 +538,11 @@ pm_jiu_maizuru_naval_arsenal_metal = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 40
-			goods_input_coal_add = 18
+			goods_input_steel_add = 30
+			goods_input_coal_add = 12
 			goods_input_engines_add = 10
-			goods_input_tools_add = 10
-			goods_output_steamers_add = 85
+			goods_input_tools_add = 5
+			goods_output_steamers_add = 75
 		}
 	}
 }
@@ -552,7 +552,7 @@ pm_jiu_kawasaki_kobe_shipyard = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 30
+			country_ship_construction_add = 10
 		}
 	}
 
@@ -564,11 +564,11 @@ pm_jiu_kawasaki_kobe_shipyard = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_wood_add = 55
-			goods_input_hardwood_add = 20
-			goods_input_fabric_add = 22
-			goods_input_tools_add = 20
-			goods_output_clippers_add = 65
+			goods_input_wood_add = 40
+			goods_input_hardwood_add = 10
+			goods_input_fabric_add = 18
+			goods_input_tools_add = 8
+			goods_output_clippers_add = 55
 		}
 	}
 }
@@ -576,11 +576,11 @@ pm_jiu_kawasaki_kobe_shipyard = {
 pm_jiu_kawasaki_kobe_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes }
+	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_ship_construction_add = 45
+			country_ship_construction_add = 18
 		}
 	}
 
@@ -592,11 +592,11 @@ pm_jiu_kawasaki_kobe_shipyard_metal = {
 			building_employment_clerks_add = 250
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 45
-			goods_input_coal_add = 20
-			goods_input_tools_add = 20
-			goods_output_steamers_add = 75
-			goods_output_engines_add = 25
+			goods_input_steel_add = 35
+			goods_input_coal_add = 12
+			goods_input_tools_add = 10
+			goods_output_steamers_add = 60
+			goods_output_engines_add = 15
 		}
 	}
 }
@@ -612,13 +612,13 @@ pm_jiu_osaka_arsenal = {
 			building_employment_clerks_add = 200
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 60
-			goods_input_hardwood_add = 30
-			goods_input_tools_add = 20
-			goods_input_explosives_add = 30
-			goods_input_lead_add = 15
-			goods_output_artillery_add = 100
-			goods_output_ammunition_add = 50
+			goods_input_steel_add = 40
+			goods_input_hardwood_add = 20
+			goods_input_tools_add = 12
+			goods_input_explosives_add = 18
+			goods_input_lead_add = 10
+			goods_output_artillery_add = 70
+			goods_output_ammunition_add = 35
 		}
 	}
 }
@@ -634,13 +634,13 @@ pm_jiu_koishikawa_arsenal = {
 			building_employment_clerks_add = 200
 		}
 		workforce_scaled = {
-			goods_input_steel_add = 45
-			goods_input_hardwood_add = 20
-			goods_input_tools_add = 20
-			goods_input_explosives_add = 25
-			goods_input_lead_add = 15
-			goods_output_small_arms_add = 120
-			goods_output_ammunition_add = 60
+			goods_input_steel_add = 30
+			goods_input_hardwood_add = 15
+			goods_input_tools_add = 12
+			goods_input_explosives_add = 18
+			goods_input_lead_add = 10
+			goods_output_small_arms_add = 80
+			goods_output_ammunition_add = 40
 		}
 	}
 }
@@ -650,16 +650,16 @@ pm_jiu_muroran_steel_works = {
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 3000
-			building_employment_machinists_add = 2200
-			building_employment_engineers_add = 1000
-			building_employment_clerks_add = 300
+			building_employment_laborers_add = 2400
+			building_employment_machinists_add = 1050
+			building_employment_engineers_add = 450
+			building_employment_clerks_add = 100
 		}
 		workforce_scaled = {
-			goods_input_iron_add = 90
-			goods_input_coal_add = 55
-			goods_input_tools_add = 25
-			goods_output_steel_add = 100
+			goods_input_iron_add = 60
+			goods_input_coal_add = 30
+			goods_input_tools_add = 2
+			goods_output_steel_add = 90
 		}
 	}
 }
@@ -669,21 +669,21 @@ pm_jiu_tomioka_silk_mill = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			building_textile_mill_throughput_add = 0.25
+			building_textile_mill_throughput_add = 0.005
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 3000
-			building_employment_machinists_add = 750
-			building_employment_engineers_add = 150
-			building_employment_clerks_add = 100
+			building_employment_laborers_add = 1500
+			building_employment_machinists_add = 400
+			building_employment_engineers_add = 75
+			building_employment_clerks_add = 25
 		}
 		workforce_scaled = {
-			goods_input_tools_add = 20
-			goods_input_coal_add = 20
-			goods_output_silk_add = 120
+			goods_input_tools_add = 3
+			goods_input_coal_add = 3
+			goods_output_silk_add = 25
 		}
 	}
 }
@@ -693,22 +693,21 @@ pm_jiu_miike_miyanohara_mine = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_infrastructure_add = 20
+			state_infrastructure_add = 1
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 3300
-			building_employment_machinists_add = 1200
-			building_employment_engineers_add = 350
-			building_employment_clerks_add = 150
+			building_employment_laborers_add = 2350
+			building_employment_machinists_add = 550
+			building_employment_engineers_add = 100
 		}
 		workforce_scaled = {
-			goods_input_tools_add = 30
-			goods_input_engines_add = 10
-			goods_input_explosives_add = 20
-			goods_output_coal_add = 200
+			goods_input_tools_add = 10
+			goods_input_engines_add = 1
+			goods_input_explosives_add = 5
+			goods_output_coal_add = 55
 		}
 	}
 }
@@ -718,22 +717,22 @@ pm_jiu_yawata_steel_works = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			building_steel_mill_throughput_add = 0.25
+			building_steel_mill_throughput_add = 0.005
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 3200
-			building_employment_machinists_add = 2500
-			building_employment_engineers_add = 1000
-			building_employment_clerks_add = 300
+			building_employment_laborers_add = 2400
+			building_employment_machinists_add = 1100
+			building_employment_engineers_add = 400
+			building_employment_clerks_add = 100
 		}
 		workforce_scaled = {
-			goods_input_iron_add = 135
-			goods_input_coal_add = 60
-			goods_input_tools_add = 20
-			goods_output_steel_add = 200
+			goods_input_iron_add = 60
+			goods_input_coal_add = 30
+			goods_input_tools_add = 2
+			goods_output_steel_add = 90
 		}
 	}
 }
@@ -743,22 +742,22 @@ pm_jiu_kamaishi_steel_works = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			building_iron_mine_throughput_add = 0.25
+			building_iron_mine_throughput_add = 0.005
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 2200
-			building_employment_machinists_add = 1200
-			building_employment_engineers_add = 500
+			building_employment_laborers_add = 2300
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 300
 			building_employment_clerks_add = 100
 		}
 		workforce_scaled = {
-			goods_input_iron_add = 75
-			goods_input_coal_add = 45
-			goods_input_tools_add = 10
-			goods_output_steel_add = 130
+			goods_input_iron_add = 40
+			goods_input_coal_add = 30
+			goods_input_tools_add = 2
+			goods_output_steel_add = 65
 		}
 	}
 }
@@ -768,22 +767,22 @@ pm_jiu_shimbashi_station = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_infrastructure_add = 40
+			state_infrastructure_add = 30
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_laborers_add = 2200
-			building_employment_machinists_add = 1000
-			building_employment_engineers_add = 300
-			building_employment_clerks_add = 500
+			building_employment_laborers_add = 1300
+			building_employment_machinists_add = 650
+			building_employment_engineers_add = 250
+			building_employment_clerks_add = 300
 		}
 		workforce_scaled = {
-			goods_input_engines_add = 10
-			goods_input_coal_add = 20
-			goods_input_tools_add = 10
-			goods_output_transportation_add = 120
+			goods_input_engines_add = 6
+			goods_input_coal_add = 12
+			goods_input_tools_add = 4
+			goods_output_transportation_add = 65
 		}
 	}
 }
@@ -799,8 +798,8 @@ pm_jiu_keage_hydroelectric_station = {
 			building_employment_clerks_add = 50
 		}
 		workforce_scaled = {
-			goods_input_tools_add = 15
-			goods_output_electricity_add = 180
+			goods_input_tools_add = 8
+			goods_output_electricity_add = 65
 		}
 	}
 }
@@ -810,25 +809,27 @@ pm_jiu_osaka_stock_exchange = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_loan_interest_rate_mult = -0.25
+			country_loan_interest_rate_mult = -0.03
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_capitalists_investment_pool_efficiency_mult = 0.5
+			state_tax_capacity_add = 5
+			state_capitalists_investment_pool_efficiency_mult = 0.06
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_clerks_add = 700
-			building_employment_bureaucrats_add = 200
-			building_employment_laborers_add = 100
+			building_employment_clerks_add = 150
+			building_employment_laborers_add = 250
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 20
-			goods_output_services_add = 50
+			goods_input_paper_add = 6
+		}
+		unscaled = {
+			building_job_attractiveness_mult = 0.1
 		}
 	}
 }
@@ -838,21 +839,21 @@ pm_jiu_yokohama_specie_bank = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_trade_capacity_mult = 0.5
-			state_trade_advantage_mult = 0.3
+			state_trade_capacity_mult = 0.1
+			state_trade_advantage_mult = 0.05
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_clerks_add = 750
-			building_employment_bureaucrats_add = 300
-			building_employment_laborers_add = 150
+			building_employment_clerks_add = 200
+			building_employment_laborers_add = 300
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 25
-			goods_input_transportation_add = 10
-			goods_output_services_add = 70
+			goods_input_paper_add = 10
+		}
+		unscaled = {
+			building_job_attractiveness_mult = 0.1
 		}
 	}
 }
@@ -862,21 +863,22 @@ pm_jiu_tokyo_stock_exchange = {
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_capitalists_investment_pool_efficiency_mult = 0.4
-			state_trade_capacity_mult = 0.25
+			state_trade_capacity_mult = 0.08
+			state_capitalists_investment_pool_efficiency_mult = 0.06
+			state_pop_qualifications_mult = 0.05
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_clerks_add = 950
-			building_employment_bureaucrats_add = 250
-			building_employment_laborers_add = 200
+			building_employment_clerks_add = 200
+			building_employment_laborers_add = 300
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 30
-			goods_input_transportation_add = 10
-			goods_output_services_add = 90
+			goods_input_paper_add = 10
+		}
+		unscaled = {
+			building_job_attractiveness_mult = 0.1
 		}
 	}
 }
@@ -886,19 +888,19 @@ pm_jiu_bank_of_japan = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_loan_interest_rate_mult = -0.35
-			country_gold_reserve_limit_mult = 0.5
+			country_loan_interest_rate_mult = -0.1
+			country_gold_reserve_limit_mult = 0.2
 		}
 	}
 
 	building_modifiers = {
 		level_scaled = {
-			building_employment_clerks_add = 950
-			building_employment_bureaucrats_add = 450
-			building_employment_laborers_add = 100
+			building_employment_clerks_add = 200
+			building_employment_bureaucrats_add = 50
+			building_employment_laborers_add = 450
 		}
 		workforce_scaled = {
-			goods_input_paper_add = 30
+			goods_input_paper_add = 15
 		}
 	}
 }
@@ -908,7 +910,7 @@ pm_jiu_osaka_mint = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_minting_mult = 0.25
+			country_minting_mult = 0.1
 		}
 	}
 
@@ -920,10 +922,56 @@ pm_jiu_osaka_mint = {
 			building_employment_clerks_add = 200
 		}
 		workforce_scaled = {
-			goods_input_copper_add = 30
-			goods_input_coal_add = 15
-			goods_input_tools_add = 15
-			goods_input_paper_add = 10
+			goods_input_copper_add = 20
+			goods_input_coal_add = 10
+			goods_input_tools_add = 10
+			goods_input_paper_add = 8
+		}
+	}
+}
+
+pm_jiu_ashio_copper_mine = {
+	texture = "gfx/interface/icons/production_method_icons/pumps.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			building_copper_mine_throughput_add = 0.005
+		}
+	}
+
+	building_modifiers = {
+		level_scaled = {
+			building_employment_laborers_add = 2350
+			building_employment_machinists_add = 550
+			building_employment_engineers_add = 100
+		}
+		workforce_scaled = {
+			goods_input_tools_add = 10
+			goods_input_coal_add = 10
+			goods_output_copper_add = 40
+		}
+	}
+}
+
+pm_jiu_yubari_coal_mine = {
+	texture = "gfx/interface/icons/production_method_icons/pumps.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			building_coal_mine_throughput_add = 0.005
+		}
+	}
+
+	building_modifiers = {
+		level_scaled = {
+			building_employment_laborers_add = 2350
+			building_employment_machinists_add = 550
+			building_employment_engineers_add = 100
+		}
+		workforce_scaled = {
+			goods_input_tools_add = 10
+			goods_input_explosives_add = 5
+			goods_output_coal_add = 55
 		}
 	}
 }

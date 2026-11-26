@@ -1,202 +1,39 @@
-﻿jiu_enact_meiji_restoration = {
-	if = {
-		limit = { jiu_can_enact_meiji_restoration = yes }
-		if = {
-			limit = { NOT = { jiu_has_restored_emperor = yes } }
-			jiu_reform_shogunate_laws = yes
-			jiu_restore_imperial_government = yes
-			jiu_conclude_restoration_journal = yes
-		}
-		if = {
-			limit = { has_social_hierarchy = edo_system }
-			set_social_hierarchy = default_social_hierarchy
-			post_notification = edo_system_disappears
-		}
-		jiu_conclude_meiji_journals = yes
-		add_modifier = {
-			name = jiu_meiji_transition
-			days = 730
-		}
-		add_loyalists = { value = 0.05 }
-		set_variable = jiu_meiji_completed
-	}
-}
+﻿# The old decision could close the main journal and leave false completion flags.
+jiu_resume_legacy_meiji_reforms = {
+	remove_variable = jiu_meiji_completed
+	remove_variable = meiji_reforms_complete_var
+	remove_variable = completed_je_meiji_army
+	remove_variable = completed_je_meiji_economy
 
-jiu_reform_shogunate_laws = {
-	if = {
-		limit = { NOT = { has_law_or_variant = law_type:law_monarchy } }
-		activate_law = law_type:law_monarchy
-	}
-	if = {
-		limit = { has_law = law_type:law_bakufu }
-		activate_law = law_type:law_autocracy
-	}
-	if = {
-		limit = {
-			has_law_or_variant = law_type:law_isolationism
-		}
-		activate_law = law_type:law_protectionism
-	}
-	if = {
-		limit = { has_law_or_variant = law_type:law_serfdom }
-		activate_law = law_type:law_tenant_farmers
-	}
-	if = {
-		limit = { has_law_or_variant = law_type:law_traditionalism }
-		activate_law = law_type:law_interventionism
-	}
-	if = {
-		limit = { has_law_or_variant = law_type:law_hereditary_bureaucrats }
-		activate_law = law_type:law_appointed_bureaucrats
-	}
-	if = {
-		limit = { has_law_or_variant = law_type:law_peasant_levies }
-		activate_law = law_type:law_professional_army
-	}
-}
+	jiu_add_missing_meiji_journal = { JOURNAL = je_meiji_main }
+	set_variable = { name = meiji_var value = 0 }
 
-jiu_restore_imperial_government = {
-	je_meiji_restoration_update_japanese_emperor = yes
-	var:emperor_var ?= {
-		set_character_as_ruler = yes
-	}
-	if = {
-		limit = { has_gov_regency = yes }
-		remove_regency_modifier = yes
-	}
-	if = {
-		limit = { any_scope_state = { state_region = s:STATE_KANTO } }
-		set_capital = STATE_KANTO
-		random_scope_state = {
-			limit = { state_region = s:STATE_KANTO }
-			set_hub_name = {
-				type = city
-				name = HUB_NAME_STATE_KANTO_city_meiji
-			}
-		}
-	}
-	ig:ig_landowners ?= {
-		leader ?= {
-			if = {
-				limit = { var:dynasty_var ?= flag:house_tokugawa }
-				retire_character = yes
-			}
-		}
-		if = {
-			limit = { has_ideology = ideology:ideology_japan_hierarchic }
-			remove_ideology = ideology_japan_hierarchic
-		}
-		if = {
-			limit = { has_ideology = ideology:ideology_japan_hierarchic_2 }
-			remove_ideology = ideology_japan_hierarchic_2
-		}
-		if = {
-			limit = { has_ideology = ideology:ideology_japan_paternalistic }
-			remove_ideology = ideology_japan_paternalistic
-		}
-		if = {
-			limit = { NOT = { has_ideology = ideology:ideology_paternalistic } }
-			add_ideology = ideology_paternalistic
-		}
-		if = {
-			limit = { NOT = { has_ideology = ideology:ideology_hierarchic } }
-			add_ideology = ideology_hierarchic
-		}
-		set_interest_group_name = ig_kazoku
-	}
-	ig:ig_armed_forces ?= {
-		if = {
-			limit = { has_ideology = ideology:ideology_bakufu }
-			remove_ideology = ideology_bakufu
-		}
-		set_interest_group_name = ig_armed_forces
-	}
-	country_clear_daimyo = yes
-	if = {
-		limit = {
-			NOT = { any_political_movement = { is_political_movement_type = movement_modernizer } }
-		}
-		create_political_movement = { type = movement_modernizer }
-	}
-}
-
-jiu_conclude_restoration_journal = {
-	if = {
-		limit = {
-			OR = {
-				has_journal_entry = je_meiji_restoration
-				has_inactive_journal_entry = je_meiji_restoration
-			}
-		}
-		conclude_journal_entry = {
-			type = je_meiji_restoration
-			outcome = je_meiji_restoration_on_imperial_victory_header
-			hidden = yes
-		}
-	}
-	set_variable = japan_emperor_restored
-	set_variable = japan_restoration_complete
-	je_meiji_restoration_cleanup = yes
-}
-
-jiu_conclude_meiji_journals = {
-	if = {
-		limit = {
-			NOR = {
-				has_journal_entry = je_meiji_main
-				has_variable = meiji_var
-			}
-		}
-		add_journal_entry = { type = je_meiji_main }
-	}
-	jiu_conclude_reform_phase = { JOURNAL = je_meiji_army COMPLETE = completed_je_meiji_army }
-	jiu_conclude_reform_phase = { JOURNAL = je_meiji_economy COMPLETE = completed_je_meiji_economy }
 	if = {
 		limit = { has_dlc_feature = ep2_content }
-		set_variable = iwakura_mission_finished
 		if = {
-			limit = { has_journal_entry = je_iwakura_mission }
-			conclude_journal_entry = {
-				type = je_iwakura_mission
-				outcome = je_iwakura_mission_on_complete_header
-				hidden = yes
+			limit = {
+				has_variable = complete_iwakura_mission
+				has_variable = iwakura_mission_finished
+				NOT = { has_variable = expedition_leader_storage_var }
 			}
-			remove_variable = on_expedition
+			change_variable = { name = meiji_var add = 1 }
+		}
+		else = {
+			remove_variable = iwakura_mission_finished
 		}
 	}
 	else = {
-		jiu_conclude_reform_phase = { JOURNAL = je_meiji_diplomacy COMPLETE = completed_je_meiji_diplomacy }
+		remove_variable = completed_je_meiji_diplomacy
+		jiu_add_missing_meiji_journal = { JOURNAL = je_meiji_diplomacy }
 	}
-	set_variable = { name = meiji_var value = 3 }
-	set_variable = meiji_reforms_complete_var
-	set_global_variable = fall_of_the_samurai_global_var
-	if = {
-		limit = { has_journal_entry = je_meiji_main }
-		conclude_journal_entry = {
-			type = je_meiji_main
-			outcome = je_standard_on_completion_header
-			hidden = yes
-		}
-	}
+
+	jiu_add_missing_meiji_journal = { JOURNAL = je_meiji_army }
+	jiu_add_missing_meiji_journal = { JOURNAL = je_meiji_economy }
 }
 
-jiu_conclude_reform_phase = {
+jiu_add_missing_meiji_journal = {
 	if = {
-		limit = {
-			NOR = {
-				has_journal_entry = $JOURNAL$
-				has_variable = $COMPLETE$
-			}
-		}
+		limit = { NOT = { has_journal_entry = $JOURNAL$ } }
 		add_journal_entry = { type = $JOURNAL$ }
 	}
-	if = {
-		limit = { has_journal_entry = $JOURNAL$ }
-		conclude_journal_entry = {
-			type = $JOURNAL$
-			outcome = je_standard_on_completion_header
-			hidden = yes
-		}
-	}
-	set_variable = $COMPLETE$
 }

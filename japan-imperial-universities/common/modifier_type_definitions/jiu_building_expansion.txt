@@ -237,3 +237,19 @@ state_building_jiu_osaka_mint_max_level_add = {
 		ai_value = 0
 	}
 }
+
+state_building_jiu_ashio_copper_mine_max_level_add = {
+	decimals = 0
+	color = good
+	game_data = {
+		ai_value = 0
+	}
+}
+
+state_building_jiu_yubari_coal_mine_max_level_add = {
+	decimals = 0
+	color = good
+	game_data = {
+		ai_value = 0
+	}
+}

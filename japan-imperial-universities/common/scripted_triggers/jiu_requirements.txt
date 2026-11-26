@@ -6,32 +6,6 @@
 	}
 }
 
-jiu_can_enact_meiji_restoration = {
-	this = c:JAP
-	NOT = { has_variable = jiu_meiji_completed }
-	# Vanilla only sets meiji_reforms_complete_var when the Edo hierarchy still exists.
-	NAND = {
-		jiu_has_restored_emperor = yes
-		has_variable = completed_je_meiji_army
-		has_variable = completed_je_meiji_economy
-		OR = {
-			AND = {
-				has_dlc_feature = ep2_content
-				has_variable = iwakura_mission_finished
-			}
-			AND = {
-				NOT = { has_dlc_feature = ep2_content }
-				has_variable = completed_je_meiji_diplomacy
-			}
-		}
-		NOR = {
-			has_journal_entry = je_meiji_main
-			has_inactive_journal_entry = je_meiji_main
-			has_social_hierarchy = edo_system
-		}
-	}
-}
-
 jiu_has_completed_building = {
 	state_has_building_type_levels = {
 		target = bt:$BUILDING$

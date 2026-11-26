@@ -11,6 +11,7 @@ building_jiu_tokyo_imperial_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_high
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_KANTO
 		owner = { this = c:JAP }
@@ -37,6 +38,7 @@ building_jiu_nagoya_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_TOKAI
 		owner = { this = c:JAP }
@@ -63,6 +65,7 @@ building_jiu_kanazawa_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_HOKUSHINETSU
 		owner = { this = c:JAP }
@@ -89,6 +92,7 @@ building_jiu_osaka_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_KANSAI
 		owner = { this = c:JAP }
@@ -115,6 +119,7 @@ building_jiu_hiroshima_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_CHUGOKU
 		owner = { this = c:JAP }
@@ -141,6 +146,7 @@ building_jiu_nagasaki_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_KYUSHU
 		owner = { this = c:JAP }
@@ -167,6 +173,7 @@ building_jiu_niigata_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_HOKUSHINETSU
 		owner = { this = c:JAP }
@@ -193,6 +200,7 @@ building_jiu_aomori_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_TOHOKU
 		owner = { this = c:JAP }
@@ -219,6 +227,7 @@ building_jiu_kyoto_imperial_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_high
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_KYOTO
 		owner = { this = c:JAP }
@@ -245,6 +254,7 @@ building_jiu_hokkaido_imperial_university = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_high
 
+	unlocking_technologies = { academia }
 	potential = {
 		state_region = s:STATE_HOKKAIDO
 		owner = { this = c:JAP }
@@ -271,6 +281,7 @@ building_jiu_nagasaki_shipyard = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_high
 
+	unlocking_technologies = { navigation }
 	potential = {
 		state_region = s:STATE_KYUSHU
 		owner = { this = c:JAP }
@@ -441,7 +452,7 @@ building_jiu_osaka_arsenal = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_very_high
 
-	unlocking_technologies = { artillery }
+	unlocking_technologies = { artillery percussion_cap steelworking intensive_agriculture }
 
 	potential = {
 		state_region = s:STATE_KANSAI
@@ -449,7 +460,6 @@ building_jiu_osaka_arsenal = {
 	}
 
 	possible = {
-		owner = { has_technology_researched = percussion_cap }
 		OR = {
 			jiu_has_completed_building = { BUILDING = building_arms_industry }
 			owner = { any_scope_state = { jiu_has_completed_building = { BUILDING = building_jiu_nagasaki_shipyard } } }
@@ -473,7 +483,7 @@ building_jiu_koishikawa_arsenal = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_high
 
-	unlocking_technologies = { rifling }
+	unlocking_technologies = { rifling percussion_cap steelworking intensive_agriculture }
 
 	potential = {
 		state_region = s:STATE_KANTO
@@ -499,9 +509,9 @@ building_jiu_muroran_steel_works = {
 	expandable = yes
 	has_max_level = yes
 	ignore_stateregion_max_level = yes
-	required_construction = jiu_construction_cost_major
+	required_construction = construction_cost_very_high
 
-	unlocking_technologies = { bessemer_process }
+	unlocking_technologies = { bessemer_process railways }
 
 	potential = {
 		state_region = s:STATE_HOKKAIDO
@@ -528,9 +538,9 @@ building_jiu_tomioka_silk_mill = {
 	expandable = yes
 	has_max_level = yes
 	ignore_stateregion_max_level = yes
-	required_construction = construction_cost_high
+	required_construction = construction_cost_medium
 
-	unlocking_technologies = { mechanized_workshops }
+	unlocking_technologies = { mechanized_workshops shaft_mining }
 
 	potential = {
 		state_region = s:STATE_KANTO
@@ -544,7 +554,7 @@ building_jiu_tomioka_silk_mill = {
 # Miike Coal Mine, Miyanohara Pit
 building_jiu_miike_miyanohara_mine = {
 	building_group = bg_jiu_historic_mining
-	city_type = city
+	city_type = mine
 	levels_per_mesh = 50
 	icon = "gfx/interface/icons/building_icons/jiu_historical/miike_miyanohara_mine.dds"
 	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
@@ -552,9 +562,9 @@ building_jiu_miike_miyanohara_mine = {
 	expandable = yes
 	has_max_level = yes
 	ignore_stateregion_max_level = yes
-	required_construction = construction_cost_high
+	required_construction = construction_cost_medium
 
-	unlocking_technologies = { atmospheric_engine }
+	unlocking_technologies = { atmospheric_engine nitroglycerin }
 
 	potential = {
 		state_region = s:STATE_KYUSHU
@@ -562,7 +572,6 @@ building_jiu_miike_miyanohara_mine = {
 	}
 
 	possible = {
-		owner = { has_technology_researched = nitroglycerin }
 		jiu_has_completed_building = { BUILDING = building_coal_mine }
 	}
 
@@ -581,9 +590,9 @@ building_jiu_yawata_steel_works = {
 	expandable = yes
 	has_max_level = yes
 	ignore_stateregion_max_level = yes
-	required_construction = jiu_construction_cost_major
+	required_construction = construction_cost_very_high
 
-	unlocking_technologies = { bessemer_process }
+	unlocking_technologies = { bessemer_process railways }
 
 	potential = {
 		state_region = s:STATE_KYUSHU
@@ -639,6 +648,7 @@ building_jiu_shimbashi_station = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_very_high
 
+	unlocking_technologies = { railways }
 	potential = {
 		state_region = s:STATE_KANTO
 		owner = { this = c:JAP }
@@ -790,7 +800,7 @@ building_jiu_osaka_mint = {
 	ignore_stateregion_max_level = yes
 	required_construction = construction_cost_medium
 
-	unlocking_technologies = { currency_standards }
+	unlocking_technologies = { currency_standards shaft_mining }
 
 	potential = {
 		state_region = s:STATE_KANSAI
@@ -802,5 +812,62 @@ building_jiu_osaka_mint = {
 	}
 
 	production_method_groups = { pmg_jiu_osaka_mint pmg_jiu_mint_upgrade }
+	ai_value = 1000
+}
+
+# Ashio Copper Mine
+building_jiu_ashio_copper_mine = {
+	building_group = bg_jiu_historic_mining
+	city_type = mine
+	levels_per_mesh = 50
+	icon = "gfx/interface/icons/building_icons/copper_mine.dds"
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+
+	expandable = yes
+	has_max_level = yes
+	ignore_stateregion_max_level = yes
+	required_construction = construction_cost_medium
+
+	unlocking_technologies = { atmospheric_engine }
+
+	potential = {
+		state_region = s:STATE_KANTO
+		owner = { this = c:JAP }
+	}
+
+	possible = {
+		jiu_has_completed_building = { BUILDING = building_copper_mine }
+	}
+
+	production_method_groups = { pmg_jiu_ashio_copper_mine pmg_jiu_industry_upgrade }
+	ai_value = 1000
+}
+
+# Yubari Coal Mine
+building_jiu_yubari_coal_mine = {
+	building_group = bg_jiu_historic_mining
+	city_type = mine
+	levels_per_mesh = 50
+	icon = "gfx/interface/icons/building_icons/coal_mine.dds"
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+
+	expandable = yes
+	has_max_level = yes
+	ignore_stateregion_max_level = yes
+	required_construction = construction_cost_medium
+
+	unlocking_technologies = { railways nitroglycerin }
+
+	potential = {
+		state_region = s:STATE_HOKKAIDO
+		owner = { this = c:JAP }
+	}
+
+	possible = {
+		jiu_has_completed_building = { BUILDING = building_coal_mine }
+		jiu_has_completed_building = { BUILDING = building_railway }
+	}
+
+	production_method_groups = { pmg_jiu_yubari_coal_mine pmg_jiu_industry_upgrade }
 	ai_value = 1000
 }

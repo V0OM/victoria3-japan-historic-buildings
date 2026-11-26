@@ -1,9 +1,9 @@
 {
   "name": "日本特色建筑 | Japan's Historic Buildings",
   "id": "japan-imperial-universities",
-  "version": "0.3.2",
+  "version": "0.3.4",
   "supported_game_version": "1.15.*",
-  "short_description": "日本本土三十座可扩建特色建筑、大学研究方向与一键明治维新。 Thirty expandable historic buildings, university research focuses, and a one-click Meiji Restoration.",
+  "short_description": "日本本土三十二座可扩建特色建筑、大学研究方向与一键开始明治维新。 Thirty-two expandable historic buildings, university research focuses, and a shortcut to start the Meiji Restoration.",
   "tags": [
     "Economy and Buildings"
   ],
