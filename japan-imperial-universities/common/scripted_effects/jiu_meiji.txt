@@ -1,5 +1,6 @@
 ﻿# The old decision could close the main journal and leave false completion flags.
 jiu_resume_legacy_meiji_reforms = {
+	jiu_clear_imperial_handover_request = yes
 	remove_variable = jiu_meiji_completed
 	remove_variable = meiji_reforms_complete_var
 	remove_variable = completed_je_meiji_army
@@ -61,6 +62,22 @@ jiu_request_imperial_handover = {
 		# The native journal can already exist in its inactive state.
 		set_variable = { name = jiu_imperial_handover_days_remaining value = 45 }
 		trigger_event = { id = jiu_imperial_handover.1 days = 1 }
+	}
+}
+
+jiu_clear_imperial_handover_request = {
+	remove_variable = jiu_imperial_handover_pending
+	remove_variable = jiu_imperial_handover_days_remaining
+}
+
+jiu_expire_imperial_handover_request = {
+	jiu_clear_imperial_handover_request = yes
+	if = {
+		limit = {
+			jiu_can_continue_imperial_handover = yes
+			NOT = { jiu_is_imperial_victory_ready = yes }
+		}
+		post_notification = jiu_imperial_handover_timed_out
 	}
 }
 

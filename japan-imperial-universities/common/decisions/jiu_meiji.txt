@@ -28,6 +28,7 @@
 					NOR = {
 						has_variable = jiu_imperial_handover_pending
 						has_variable = jiu_imperial_handover_days_remaining
+						jiu_is_imperial_victory_ready = yes
 					}
 				}
 				OR = {

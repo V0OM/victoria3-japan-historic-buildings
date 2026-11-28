@@ -2,7 +2,7 @@
   "name": "日本特色建筑 | Japan's Historic Buildings",
   "id": "japan-imperial-universities",
   "version": "0.3.7",
-  "supported_game_version": "1.15.*",
+  "supported_game_version": "1.15.2",
   "short_description": "日本本土三十二座可扩建特色建筑、大学研究方向与一键大政奉还。 Thirty-two expandable historic buildings, university research focuses, and a shortcut to return power to the Emperor.",
   "tags": [
     "Economy and Buildings"

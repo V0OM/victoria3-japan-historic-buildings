@@ -18,6 +18,28 @@ jiu_needs_legacy_meiji_recovery = {
 	jiu_has_restored_emperor = yes
 }
 
+jiu_can_continue_imperial_handover = {
+	is_player = yes
+	c:JAP ?= this
+	country_has_monarchy_law = yes
+	is_not_in_civil_war = yes
+	NOT = { has_variable = japan_restoration_complete }
+}
+
+# Mirror the Imperial Victory outcome in vanilla common/journal_entries/00_meiji_restoration.txt.
+# A request whose outcome is already ready can finish through the native journal tick.
+jiu_is_imperial_victory_ready = {
+	has_journal_entry = je_meiji_restoration
+	has_variable = restoration_timer_var
+	var:restoration_timer_var >= 6
+	ruler ?= { has_trait = special_character_japanese_emperor }
+	NOT = { any_civil_war = { civil_war_progress > 0 } }
+	NOT = { has_law = law_type:law_bakufu }
+	ig:ig_landowners ?= {
+		leader ?= { NOT = { var:dynasty_var ?= flag:house_tokugawa } }
+	}
+}
+
 jiu_has_open_trade = {
 	custom_tooltip = {
 		text = jiu_has_open_trade_tt
