@@ -1,3 +1,58 @@
-﻿INJECT:industry_charter = {
-	cooldown = { years = 0 }
+﻿# Victoria 3 1.15.2 industry charter with the cooldown omitted.
+# The charter schema defaults to no cooldown. Replace the object because INJECT merges duration values.
+REPLACE:industry_charter = {
+    type = industry
+
+    icon = "gfx/interface/icons/company_charter_icons/industry_charter.dds"
+
+    additional_input = yes
+
+    ai_possible = {
+        company_prosperity >= 50
+    }
+
+    ai_weight = {
+        value = 10
+
+        if = {
+            limit = {
+                owner = {
+                    has_strategy = ai_strategy_industrial_expansion
+                }
+            }
+            add = 10
+        }
+
+        if = {
+            limit = {
+                owner ?= {
+                    has_journal_entry = je_zaibatsu
+                    has_variable = ai_zaibatsu_curtail
+                }
+                OR = {
+                    is_company_type = company_type:company_mitsui
+                    is_company_type = company_type:company_mitsubishi
+                    is_company_type = company_type:company_sumitomo
+                    is_company_type = company_type:company_yasuda
+                }
+            }
+            add = -20
+        }
+
+        if = {
+            limit = {
+                owner ?= {
+                    has_journal_entry = je_zaibatsu
+                    has_variable = ai_zaibatsu_cement
+                }
+                OR = {
+                    is_company_type = company_type:company_mitsui
+                    is_company_type = company_type:company_mitsubishi
+                    is_company_type = company_type:company_sumitomo
+                    is_company_type = company_type:company_yasuda
+                }
+            }
+            add = 20
+        }
+    }
 }

@@ -37,3 +37,94 @@ jiu_add_missing_meiji_journal = {
 		add_journal_entry = { type = $JOURNAL$ }
 	}
 }
+
+jiu_conclude_tenpo_crisis = {
+	if = {
+		limit = { has_journal_entry = je_tenpo_crisis }
+		custom_tooltip = jiu_tenpo_success_effect_tt
+		hidden_effect = {
+			conclude_journal_entry = {
+				type = je_tenpo_crisis
+				outcome = je_standard_on_completion_header
+			}
+		}
+	}
+}
+
+jiu_request_imperial_handover = {
+	if = {
+		limit = { has_law_or_variant = law_type:law_isolationism }
+		activate_law = law_type:law_mercantilism
+	}
+
+	hidden_effect = {
+		# The native journal can already exist in its inactive state.
+		set_variable = { name = jiu_imperial_handover_days_remaining value = 45 }
+		trigger_event = { id = jiu_imperial_handover.1 days = 1 }
+	}
+}
+
+jiu_complete_imperial_handover = {
+	if = {
+		limit = { has_law = law_type:law_bakufu }
+		# The accepted abdication in ep2_meiji.51 uses this distribution of power.
+		activate_law = law_type:law_oligarchy
+	}
+
+	if = {
+		limit = {
+			NOT = { ruler ?= { has_trait = special_character_japanese_emperor } }
+		}
+		country_restore_japanese_emperor = yes
+	}
+	je_meiji_restoration_update_japanese_emperor = yes
+
+	# Apply the changes of the historical Kogosho option in country scope.
+	every_scope_character = {
+		limit = {
+			has_variable = former_shogun_var
+			has_role = character_role_magnate
+		}
+		remove_character_role = character_role_magnate
+	}
+
+	if = {
+		limit = {
+			ig:ig_landowners ?= {
+				leader ?= { var:dynasty_var ?= flag:house_tokugawa }
+			}
+		}
+		ordered_scope_character = {
+			limit = {
+				is_interest_group_type = ig_landowners
+				NOR = {
+					has_variable = former_shogun_var
+					var:dynasty_var ?= flag:house_tokugawa
+					has_trait = special_character_japanese_emperor
+				}
+			}
+			order_by = prominence
+			position = 0
+			check_range_bounds = no
+			set_as_interest_group_leader = yes
+		}
+	}
+
+	# A very early save can have no other eligible landowner politician.
+	if = {
+		limit = {
+			ig:ig_landowners ?= {
+				leader ?= { var:dynasty_var ?= flag:house_tokugawa }
+			}
+		}
+		create_character = {
+			role = politician
+			interest_group = ig_landowners
+			culture = cu:japanese
+			on_created = { set_as_interest_group_leader = yes }
+		}
+	}
+
+	# Meet the native journal's six-month threshold for an imperial victory.
+	set_variable = { name = restoration_timer_var value = 6 }
+}

@@ -1,1 +1,2 @@
-﻿jiu_construction_cost_major = 1000
+﻿# Kure Naval Arsenal costs 1000 construction points. The vanilla very-high tier is 800.
+jiu_construction_cost_major = 1000

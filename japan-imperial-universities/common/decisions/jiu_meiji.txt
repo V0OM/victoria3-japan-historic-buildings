@@ -3,17 +3,16 @@
 		is_player = yes
 		this = c:JAP
 		OR = {
+			jiu_needs_legacy_meiji_recovery = yes
 			AND = {
-				has_variable = jiu_meiji_completed
-				jiu_has_restored_emperor = yes
-			}
-			AND = {
-				has_law = law_type:law_monarchy
-				has_law = law_type:law_bakufu
-				has_law_or_variant = law_type:law_isolationism
-				NOR = {
-					has_variable = japan_restoration_complete
+				country_has_monarchy_law = yes
+				NOT = { has_variable = japan_restoration_complete }
+				OR = {
 					has_journal_entry = je_meiji_restoration
+					AND = {
+						has_law = law_type:law_monarchy
+						has_law = law_type:law_bakufu
+					}
 				}
 			}
 		}
@@ -21,24 +20,61 @@
 
 	possible = {
 		OR = {
-			has_variable = jiu_meiji_completed
+			jiu_needs_legacy_meiji_recovery = yes
 			AND = {
-				has_technology_researched = international_trade
-				NOT = { has_law_or_variant = law_type:law_command_economy }
+				is_not_in_civil_war = yes
+				custom_tooltip = {
+					text = jiu_meiji_handover_ready_tt
+					NOR = {
+						has_variable = jiu_imperial_handover_pending
+						has_variable = jiu_imperial_handover_days_remaining
+					}
+				}
+				OR = {
+					NOT = { has_law_or_variant = law_type:law_isolationism }
+					has_technology_researched = international_trade
+				}
+				custom_tooltip = {
+					text = jiu_meiji_handover_available_tt
+					OR = {
+						NOT = { has_variable = je_meiji_restoration_proclaim_imperial_restoration_var }
+						has_variable = japan_renewed_bakufu
+						var:restoration_timer_var > 0
+					}
+				}
 			}
 		}
 	}
 
 	when_taken = {
+		jiu_conclude_tenpo_crisis = yes
 		if = {
-			limit = { has_variable = jiu_meiji_completed }
+			limit = { jiu_needs_legacy_meiji_recovery = yes }
 			custom_tooltip = jiu_meiji_resume_effect_tt
 			hidden_effect = { jiu_resume_legacy_meiji_reforms = yes }
 		}
 		else = {
-			activate_law = law_type:law_free_trade
-			custom_tooltip = jiu_meiji_start_effect_tt
+			custom_tooltip = jiu_meiji_handover_effect_tt
+			jiu_request_imperial_handover = yes
 		}
+	}
+
+	ai_chance = { value = 0 }
+}
+
+jiu_complete_tenpo_after_meiji = {
+	is_shown = {
+		is_player = yes
+		this = c:JAP
+		has_journal_entry = je_tenpo_crisis
+		OR = {
+			has_journal_entry = je_meiji_restoration
+			has_variable = japan_restoration_complete
+		}
+	}
+
+	when_taken = {
+		jiu_conclude_tenpo_crisis = yes
 	}
 
 	ai_chance = { value = 0 }

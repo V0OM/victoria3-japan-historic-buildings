@@ -112,12 +112,12 @@ pm_jiu_institute_advanced = {
 }
 
 pm_jiu_shipyard_standard = {
-	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	texture = "gfx/interface/icons/production_method_icons/anchorage.dds"
 	is_default = yes
 }
 
 pm_jiu_shipyard_mechanical = {
-	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
+	texture = "gfx/interface/icons/production_method_icons/mechanized_workshops.dds"
 	unlocking_technologies = { mechanical_tools }
 	country_modifiers = {
 		workforce_scaled = {
@@ -135,7 +135,7 @@ pm_jiu_shipyard_mechanical = {
 }
 
 pm_jiu_shipyard_electrical = {
-	texture = "gfx/interface/icons/production_method_icons/watertube_boiler.dds"
+	texture = "gfx/interface/icons/invention_icons/gantry_crane.dds"
 	unlocking_technologies = { gantry_cranes electrical_generation }
 	country_modifiers = {
 		workforce_scaled = {
@@ -392,6 +392,7 @@ pm_jiu_mint_electric_press = {
 
 pm_jiu_muroran_civil_supply = {
 	texture = "gfx/interface/icons/production_method_icons/blister_steel_process.dds"
+	is_default = yes
 }
 
 pm_jiu_muroran_ordnance_supply = {

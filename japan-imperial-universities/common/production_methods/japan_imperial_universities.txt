@@ -271,6 +271,7 @@ pm_jiu_hokkaido_imperial_university = {
 
 pm_jiu_nagasaki_shipyard = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -299,7 +300,7 @@ pm_jiu_nagasaki_shipyard = {
 pm_jiu_nagasaki_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -327,6 +328,7 @@ pm_jiu_nagasaki_shipyard_metal = {
 
 pm_jiu_yokosuka_shipyard = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -355,7 +357,7 @@ pm_jiu_yokosuka_shipyard = {
 pm_jiu_yokosuka_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -383,6 +385,7 @@ pm_jiu_yokosuka_shipyard_metal = {
 
 pm_jiu_kure_naval_arsenal = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -410,7 +413,7 @@ pm_jiu_kure_naval_arsenal = {
 pm_jiu_kure_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -438,6 +441,7 @@ pm_jiu_kure_naval_arsenal_metal = {
 
 pm_jiu_sasebo_naval_arsenal = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -465,7 +469,7 @@ pm_jiu_sasebo_naval_arsenal = {
 pm_jiu_sasebo_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -493,6 +497,7 @@ pm_jiu_sasebo_naval_arsenal_metal = {
 
 pm_jiu_maizuru_naval_arsenal = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -521,7 +526,7 @@ pm_jiu_maizuru_naval_arsenal = {
 pm_jiu_maizuru_naval_arsenal_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -549,6 +554,7 @@ pm_jiu_maizuru_naval_arsenal_metal = {
 
 pm_jiu_kawasaki_kobe_shipyard = {
 	texture = "gfx/interface/icons/production_method_icons/wooden_ships.dds"
+	is_default = yes
 
 	country_modifiers = {
 		workforce_scaled = {
@@ -576,7 +582,7 @@ pm_jiu_kawasaki_kobe_shipyard = {
 pm_jiu_kawasaki_kobe_shipyard_metal = {
 	texture = "gfx/interface/icons/production_method_icons/reinforced_steam_ships.dds"
 
-	unlocking_technologies = { gantry_cranes steelworking atmospheric_engine }
+	unlocking_technologies = { gantry_cranes }
 
 	country_modifiers = {
 		workforce_scaled = {

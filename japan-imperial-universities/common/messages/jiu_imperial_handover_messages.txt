@@ -1,0 +1,6 @@
+﻿jiu_imperial_handover_timed_out = {
+	type = country
+	texture = "gfx/interface/icons/notification_icons/bureaucracy.dds"
+
+	notification_type = toast
+}

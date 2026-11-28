@@ -1,0 +1,85 @@
+﻿namespace = jiu_imperial_handover
+
+jiu_imperial_handover.1 = {
+	type = country_event
+	hidden = yes
+
+	trigger = {
+		OR = {
+			has_variable = jiu_imperial_handover_pending # Timed flag used by older saves.
+			has_variable = jiu_imperial_handover_days_remaining
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = { has_variable = jiu_imperial_handover_days_remaining }
+			change_variable = { name = jiu_imperial_handover_days_remaining subtract = 1 }
+		}
+		if = {
+			limit = {
+				NAND = {
+					is_player = yes
+					c:JAP ?= this
+					country_has_monarchy_law = yes
+					is_not_in_civil_war = yes
+					NOT = { has_variable = japan_restoration_complete }
+				}
+			}
+			remove_variable = jiu_imperial_handover_pending
+			remove_variable = jiu_imperial_handover_days_remaining
+		}
+		else_if = {
+			limit = {
+				has_variable = jiu_imperial_handover_days_remaining
+				var:jiu_imperial_handover_days_remaining <= 0
+			}
+			trigger_event = { id = jiu_imperial_handover.2 }
+		}
+		else_if = {
+			limit = { has_journal_entry = je_meiji_restoration }
+			jiu_complete_imperial_handover = yes
+			# Observe the native journal without running the handover again.
+			if = {
+				limit = { has_variable = jiu_imperial_handover_days_remaining }
+				trigger_event = { id = jiu_imperial_handover.2 days = 1 }
+			}
+		}
+		else = {
+			trigger_event = { id = jiu_imperial_handover.1 days = 1 }
+		}
+	}
+}
+
+jiu_imperial_handover.2 = {
+	type = country_event
+	hidden = yes
+
+	trigger = {
+		has_variable = jiu_imperial_handover_days_remaining
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				NAND = {
+					is_player = yes
+					c:JAP ?= this
+					NOT = { has_variable = japan_restoration_complete }
+				}
+			}
+			remove_variable = jiu_imperial_handover_days_remaining
+		}
+		else = {
+			change_variable = { name = jiu_imperial_handover_days_remaining subtract = 1 }
+			if = {
+				limit = { var:jiu_imperial_handover_days_remaining <= 0 }
+				remove_variable = jiu_imperial_handover_days_remaining
+				post_notification = jiu_imperial_handover_timed_out
+			}
+			else = {
+				trigger_event = { id = jiu_imperial_handover.2 days = 1 }
+			}
+		}
+	}
+}

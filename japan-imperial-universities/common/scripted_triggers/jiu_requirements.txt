@@ -13,6 +13,11 @@ jiu_has_completed_building = {
 	}
 }
 
+jiu_needs_legacy_meiji_recovery = {
+	has_variable = jiu_meiji_completed
+	jiu_has_restored_emperor = yes
+}
+
 jiu_has_open_trade = {
 	custom_tooltip = {
 		text = jiu_has_open_trade_tt
